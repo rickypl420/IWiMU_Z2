@@ -72,4 +72,5 @@ Usunięcie ich skróciłoby bazę o 6 reguł, ale pogorszyłoby wyjaśnienia, dl
 ## Użycie narzędzi AI
 
 Claude (Anthropic): uzupełnienie TODO 3–7 weryfikatora i TODO 1–4 w `app.py`, dopisanie modułu
-wyjaśnień, README i szkic sprawozdania. Wyniki sprawdzono uruchomieniem kodu.
+wyjaśnień, README i szkic sprawozdania. Cursor: weryfikacja uruchomieniem kodu (10/10, 0/0, testy)
+oraz uzupełnienie skrótu commita w sprawozdaniu.
