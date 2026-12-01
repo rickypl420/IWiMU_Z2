@@ -1,0 +1,27 @@
+Trening: 787 przypadków | test (nieużywany): 197
+Pipeline: OneHotEncoder(['deszcz', 'bagaz', 'czas']) + liczby bez zmian -> DecisionTreeClassifier(criterion='gini', max_depth=4, random_state=42)
+Głębokość: 4 | liście: 6 | korzeń: bagaz_duzy <= 0.50
+Korzeń: Gini 0.629 -> lewa 0.666 (n=522), prawa 0.000 (n=265); spadek nieczystości 0.188
+Zgodność z etykietami silnika na TRENINGU: 0.972
+
+Zgodność na treningu wg klas (klasa: przypadki, zgodne, przewidywane jako ta klasa):
+  autobus               237  237  243
+  pieszo                  9    0    0
+  pieszo z parasolem     13    0    0
+  rower                 134  134  150
+  samochod              394  394  394
+
+Liście (id: klasa, przypadki treningowe, zgodne z klasą liścia):
+  liść 4: rower                  18    8
+  liść 5: autobus               180  180
+  liść 7: rower                 132  126
+  liść 8: autobus                63   57
+  liść 9: samochod              129  129
+  liść 10: samochod              265  265
+
+Ważność cech (suma spadku Gini):
+  bagaz_duzy       0.320
+  deszcz_mocny     0.312
+  deszcz_sredni    0.161
+  czas_duzo        0.159
+  odleglosc_km     0.049

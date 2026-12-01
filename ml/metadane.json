@@ -1,0 +1,49 @@
+{
+  "baza_wiedzy": "moja_dziedzina.json",
+  "liczba_regul": 28,
+  "cel": "decyzja",
+  "label_source": "rule_engine",
+  "seed": 42,
+  "sposob_probkowania": "pelne_wyliczenie",
+  "rozmiar_przestrzeni_wejsc": 984,
+  "domeny": {
+    "odleglosc_km": [
+      0,
+      40
+    ],
+    "deszcz": [
+      "mocny",
+      "sredni",
+      "lekki",
+      "brak"
+    ],
+    "bagaz": [
+      "duzy",
+      "maly",
+      "brak"
+    ],
+    "czas": [
+      "malo",
+      "duzo"
+    ]
+  },
+  "liczba_wierszy": 984,
+  "unikalne_wejscia": 984,
+  "liczba_luk": 0,
+  "szum_etykiet": "brak",
+  "kolumny": [
+    "sample_id",
+    "odleglosc_km",
+    "deszcz",
+    "bagaz",
+    "czas",
+    "decyzja",
+    "label_source"
+  ],
+  "kolumny_poza_X": [
+    "sample_id",
+    "decyzja",
+    "label_source",
+    "odleglosc (wniosek pośredni silnika)"
+  ]
+}

@@ -1,0 +1,16 @@
+|--- bagaz_duzy <= 0.50
+|   |--- deszcz_mocny <= 0.50
+|   |   |--- czas_duzo <= 0.50
+|   |   |   |--- odleglosc_km <= 3.50
+|   |   |   |   |--- class: rower
+|   |   |   |--- odleglosc_km >  3.50
+|   |   |   |   |--- class: autobus
+|   |   |--- czas_duzo >  0.50
+|   |   |   |--- deszcz_sredni <= 0.50
+|   |   |   |   |--- class: rower
+|   |   |   |--- deszcz_sredni >  0.50
+|   |   |   |   |--- class: autobus
+|   |--- deszcz_mocny >  0.50
+|   |   |--- class: samochod
+|--- bagaz_duzy >  0.50
+|   |--- class: samochod
