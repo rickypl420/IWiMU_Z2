@@ -1,0 +1,28 @@
+{
+ "parametry": {
+  "drzewo__max_depth": 8,
+  "drzewo__min_samples_leaf": 1
+ },
+ "klasy": [
+  "autobus",
+  "pieszo",
+  "pieszo z parasolem",
+  "rower",
+  "samochod"
+ ],
+ "metryka_wyboru": "f1_macro",
+ "cv_f1_macro": 0.964,
+ "liczba_foldow": 5,
+ "cechy": [
+  "odleglosc_km",
+  "deszcz",
+  "bagaz",
+  "czas"
+ ],
+ "klasa_roc": "samochod",
+ "oof_macro_f1": 0.966,
+ "oof_balanced_accuracy": 0.975,
+ "roc_auc": 1.0,
+ "najslabsza_klasa": "pieszo",
+ "najczesciej_mylona_z": "rower"
+}
